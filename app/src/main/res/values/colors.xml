@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#4A90E2</color>
+    <color name="backgroundSoft">#FFEFF7</color>
+    <color name="cardBg">#FFFFFF</color>
+    <color name="textTitle">#222222</color>
+    <color name="textSubtitle">#666666</color>
+    <color name="green_toolbar">#4CAF50</color>
+</resources>
